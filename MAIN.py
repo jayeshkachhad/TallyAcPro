@@ -1,3 +1,4 @@
+import utils.session
 import pandas as pd
 import requests
 import xml.etree.ElementTree as ET
@@ -114,6 +115,7 @@ def generate_xml(row, party_name):
     </STATICVARIABLES>
 
    </REQUESTDESC>
+
 
    <REQUESTDATA>
 
